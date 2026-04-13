@@ -1,0 +1,24 @@
+{
+  "POO": {
+    "explorer_delay_ms": 500,
+    "launch_delay_ms": 20,
+    "explorer_groups": [
+      [
+        "C:\\Users\\carva\\OneDrive\\Documentos\\GitHub\\T1-UALG\\2º ANO\\Programação Orientada a Objetos\\IdeaProjects",
+        "C:\\Users\\carva\\OneDrive\\Documentos\\GitHub\\T1-UALG\\2º ANO\\Programação Orientada a Objetos\\Labs",
+        "C:\\Users\\carva\\OneDrive\\Documentos\\GitHub\\T1-UALG\\2º ANO\\Programação Orientada a Objetos\\Teóricas"
+      ],
+      [
+        "C:\\Users\\carva\\OneDrive\\Documentos\\GitHub\\Quickworkmenu"
+      ]
+    ],
+    "apps": [
+      "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3.2\\bin\\idea64.exe"
+    ],
+    "files": [
+      "C:\\Users\\carva\\OneDrive\\Documentos\\GitHub\\T1-UALG\\2º ANO\\Programação Orientada a Objetos\\Labs\\POO25-26Lab5-Nav.pdf"
+    ],
+    "urls": [],
+    "commands": []
+  }
+}
